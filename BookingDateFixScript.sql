@@ -1,0 +1,20 @@
+Select *, STR_TO_DATE(`BOOKING_DATE`, '%m/%d/%Y') as BOOKING_DATE_Formatted,
+COALESCE(NULLIF(`BOND_AMT`, ''), -1) AS`BOND_AMT_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_2`, ''), -1) AS`BOND_AMT_2_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_3`, ''), -1) AS`BOND_AMT_3_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_4`, ''), -1) AS`BOND_AMT_4_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_5`, ''), -1) AS`BOND_AMT_5_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_6`, ''), -1) AS`BOND_AMT_6_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_7`, ''), -1) AS`BOND_AMT_7_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_8`, ''), -1) AS`BOND_AMT_8_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_9`, ''), -1) AS`BOND_AMT_9_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_10`, ''), -1) AS`BOND_AMT_10_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_11`, ''), -1) AS`BOND_AMT_11_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_12`, ''), -1) AS`BOND_AMT_12_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_13`, ''), -1) AS`BOND_AMT_13_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_14`, ''), -1) AS`BOND_AMT_14_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_15`, ''), -1) AS`BOND_AMT_15_Formatted`,
+COALESCE(NULLIF(`BOND_AMT_16`, ''), -1) AS`BOND_AMT_16_Formatted`
+
+
+FROM sakila.allencountyinmateencoded;

@@ -1,0 +1,21 @@
+Select `INDEX`, `INMATEINFOLINK`, `NAME`, GreaatestBONDAMOUNT
+From (
+SELECT *, Greatest(CAST(`BOND_AMT_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_2_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_3_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_4_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_5_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_6_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_7_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_8_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_9_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_10_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_11_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_12_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_13_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_14_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_15_Formatted` AS DECIMAL(10,2)),
+CAST(`BOND_AMT_16_Formatted` AS DECIMAL(10,2))
+) AS GreaatestBONDAMOUNT
+
+ FROM sakila.allencountyinmateencodedjsonoutput ) as sub;
